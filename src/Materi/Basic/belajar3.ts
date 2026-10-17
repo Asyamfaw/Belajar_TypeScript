@@ -11,6 +11,8 @@ const murid: {
     major: 'Software Developer'
 };
 
+console.log(murid);
+
 /*  Masalahnya: Object Type bisa panjang 😵
     Bayangkan object kita punya 10 property: 
     const murid: {
@@ -62,20 +64,28 @@ const murid2: Murid = {
     major: 'Software Developer'
 };
 
-
+console.log(murid1, murid2);
 
 /*  
     Property tambahan akan ditolak
     Property yang berbeda type
+
+    Satu object bisa memiliki banyak jenis type:
 */
 
 type Pelanggan = {
     name: string;
     age: number;
+    skill: string[];
+    pelanggan: boolean;
 };
 
 const pelanggan: Pelanggan = {
     name: 'Monyed',
     age: 16,
-    // school: 'IDN' ==> ini akan ditolak
+    skill: ['HTML', 'CSS', 'JavaScript'],
+    pelanggan: true,
+    // school: 'IDN' ==> ini akan ditolak 
 };
+
+console.log(pelanggan);

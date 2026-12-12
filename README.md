@@ -40,5 +40,3 @@ Sambil ngoding TypeScript biar gak tantrum, wajib didampingi oleh waifu/char fav
 >
 > 4. **Jaminan Kualitas:** Kodingan di repo ini 100% diproduksi menggunakan energi Kopi + Zero Two power. Kalau ada bug, itu bukan bug... tapi fitur rahasia yang sengaja dibuat untuk melatih mental penilai. 🗿
 >
-> 5. **Hal Terpenting**
-![Hal Terpenting](images/JanganMainlk2.png)
